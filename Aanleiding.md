@@ -1,3 +1,3 @@
 # BPMN model
 
-# Knelpunt - 1 
+# Knelpunten

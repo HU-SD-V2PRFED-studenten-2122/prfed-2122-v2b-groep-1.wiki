@@ -1,1 +1,1 @@
-Op de opleiding bedrijfskunde binnen de hoge school Utrecht is er een bezemregeling. De bezemregeling wordt weergeven en aangepast in een excel bestand.
+.

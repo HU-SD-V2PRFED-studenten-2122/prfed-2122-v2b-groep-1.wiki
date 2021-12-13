@@ -3,7 +3,7 @@ Er moet een Excel bestand geüpload kunnen worden, en die data moet zichtbaar wo
 
 * (use cases)
 
-# MVP - 3 data bewerken en lezen in tool
+# MVP - 2 data bewerken en lezen in tool
 De data moet bewerkt en op een makkelijke manier gelezen kunnen worden in de tool.
 
 * (use cases)

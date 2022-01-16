@@ -5,4 +5,5 @@ De aanleiding/kwestie voor deze opdracht is dat studenten het lastig hebben met 
 # Knelpunten
 
 * De onderwijscoördinator en examencommissie willen liever niet af van het excel bestand omdat ze het fijn vinden werken en omat ze denken dat het nodig is.
+
 * het excel bestand staat vol met onnodige aantekeningen, wisselende namen en met raar ingevulde velden, waardoor het inlezen van het bestand lastig is.  

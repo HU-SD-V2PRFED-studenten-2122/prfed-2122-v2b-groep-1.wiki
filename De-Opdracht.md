@@ -1,7 +1,10 @@
 # MVP - 1 
 
+De excel sheet online leesbaar krijgen en zorgen dat de docenten/exemencom kunnen inloggen zodat ze bij de draft versie van de nieuwe sheet kunnen.
 
-* [Als gebruiker wil ik de goedgekeurde sheets van ieder jaar kunnen zien, zodat ik weet welke wijzingen er in de verschillende vakken zijn geweest](https://github.com/HU-SD-V2PRFED-studenten-2122/prfed-2122-v2b-groep-1/issues/6)
+
+* [Als gebruiker wil ik de goedgekeurde sheets van ieder jaar kunnen zien, zodat ik weet welke wijzingen er in de verschillende vakken zijn geweest]
+(https://github.com/HU-SD-V2PRFED-studenten-2122/prfed-2122-v2b-groep-1/issues/6)
 * [Als geauthentiseerde gebruiker wil ik de draft-sheet kunnen zien, zodat ik de voortgang hiervan kan bijhouden en er eventueel wijzigingen aan kan maken of voorstellen](https://github.com/HU-SD-V2PRFED-studenten-2122/prfed-2122-v2b-groep-1/issues/7)
 
 # MVP - 2 

@@ -8,4 +8,4 @@ De aanleiding/kwestie voor deze opdracht is dat studenten het lastig hebben met 
 
 * Het excel bestand staat vol met onnodige aantekeningen, wisselende namen en met raar ingevulde velden, waardoor het inlezen van het bestand lastig is. 
 
-* er zijn heel veel verschillende versies van het bestand omdat er elk jaar een nieuwe wordt gemaakt. 
+* er zijn heel veel verschillende versies van het bestand omdat er elk jaar een nieuwe wordt gemaakt. dit een het feit dat er overal wisselingen zijn in naamgeving zorgt voor een heel moeilijk te begrijpen bestand

@@ -2,7 +2,8 @@ De aanleiding/kwestie voor deze opdracht is dat studenten het lastig hebben met 
 
 # BPMN model
 
-![BPMN](docs/fotos/Business%20Process%20Diagram1.jpg)
+![BPMN](https://github.com/HU-SD-V2PRFED-studenten-2122/prfed-2122-v2b-groep-1/blob/main/docs/fotos/Business%20Process%20Diagram1.jpg)
+
 
 # Knelpunten
 

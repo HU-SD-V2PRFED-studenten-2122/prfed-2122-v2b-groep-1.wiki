@@ -2,6 +2,8 @@ De aanleiding/kwestie voor deze opdracht is dat studenten het lastig hebben met 
 
 # BPMN model
 
+![BPMN](docs/fotos/Business Process Diagram1.jpg)
+
 # Knelpunten
 
 * De onderwijscoördinator en examencommissie willen liever niet af van het excel bestand omdat ze het fijn vinden werken en omat ze denken dat het nodig is.

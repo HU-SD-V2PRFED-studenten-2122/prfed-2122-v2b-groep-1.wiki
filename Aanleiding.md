@@ -2,7 +2,7 @@ De aanleiding/kwestie voor deze opdracht is dat studenten het lastig hebben met 
 
 # BPMN model
 
-![BPMN](docs/fotos/Business Process Diagram1.jpg)
+![BPMN](docs/fotos/Business%20Process%20Diagram1.jpg)
 
 # Knelpunten
 

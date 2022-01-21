@@ -5,7 +5,9 @@ De aanleiding/kwestie voor deze opdracht is dat studenten het lastig hebben met 
 ![BPMN](https://github.com/HU-SD-V2PRFED-studenten-2122/prfed-2122-v2b-groep-1/blob/main/docs/fotos/Business%20Process%20Diagram1.jpg)
 
 Binnen de school zijn er niet heel veel processen die te maken hebben met het b/c sheet maken. 
-1. Eerst wordt het bestand van vorig jaar gepakt en aangepast door de onderwijscoördinator zodat het in lijn ligt met het nieuwe aankomende schooljaar. Vervolgens wordt het opgestuurd naar de examencommissie die er naar gaan kijken of het bestand volgens hun klopt en of ze het eens zijn met de veranderingen. 
+1. Eerst wordt het bestand van vorig jaar gepakt en aangepast door de onderwijscoördinator zodat het in lijn ligt met het nieuwe aankomende schooljaar.
+ 
+Vervolgens wordt het opgestuurd naar de examencommissie die er naar gaan kijken of het bestand volgens hun klopt en of ze het eens zijn met de veranderingen. 
 
 Als het wordt goedgekeurd dan wordt het bestand opgeslagen en het proces afgerond, maar als het niet wordt goedgekeurd moet het eerst verbeterd worden om daarna weer nagekeken te worden tot ze er blij mee zijn.
 
